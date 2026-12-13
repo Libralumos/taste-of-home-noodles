@@ -2,7 +2,7 @@ from pathlib import Path
 
 DISH = "Tomato-egg noodles:"
 TRICK = "fry eggs in scallion oil, then scrape the sweet pan edges in."
-LINE = DISH + " " + TRICK
+LINE = " ".join((DISH, TRICK))
 
 
 def main() -> None:
